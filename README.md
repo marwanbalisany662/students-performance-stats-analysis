@@ -72,7 +72,7 @@ pip install -r requirements.txt
 jupyter notebook analysis.ipynb
 
 # 4. launch the interactive GUI
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 The GUI opens automatically at <http://localhost:8501>.
