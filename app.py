@@ -129,7 +129,7 @@ tab1, tab2, tab3, tab4 = st.tabs([
 with tab1:
     st.header("Data explorer")
 
-    st.subheader("Dataset preview")
+    st.subheader("Data preview")
     n_rows = st.slider("Rows to show", 5, 100, 15, key="preview_rows")
     st.dataframe(df.head(n_rows), use_container_width=True)
 
