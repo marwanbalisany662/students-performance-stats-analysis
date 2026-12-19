@@ -127,7 +127,7 @@ tab1, tab2, tab3, tab4 = st.tabs([
 # TAB 1 — DATA EXPLORER
 # ============================================================================
 with tab1:
-    st.header("Data Explorer")
+    st.header("Data explorer")
 
     st.subheader("Dataset preview")
     n_rows = st.slider("Rows to show", 5, 100, 15, key="preview_rows")
