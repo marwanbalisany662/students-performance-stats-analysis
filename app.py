@@ -453,7 +453,7 @@ with tab3:
 # TAB 4 — HYPOTHESIS TESTING LAB
 # ============================================================================
 with tab4:
-    st.header("Hypothesis Testing Lab")
+    st.header("Hypothesis testing lab")
     st.caption(f"Significance level **α = {alpha}** (change it in the sidebar).")
 
     test = st.selectbox("Choose a test", [
