@@ -48,10 +48,12 @@ students-performance-stats-analysis/
 ├── .gitignore
 ├── dataset/
 │   └── StudentsPerformance.csv
-├── images/                 generated charts and GUI screenshots
 ├── analysis.ipynb          full statistical analysis (v1.0)
 ├── app.py                  interactive Streamlit GUI (v2.0)
-└── report.pdf              final written report
+├── report.pdf              final written report
+├── presentation.pptx       slides
+├── 01_histogram.png ...    generated charts
+└── gui_tab1.png ...        GUI screenshots
 ```
 
 ---
@@ -88,7 +90,7 @@ Dataset preview with an adjustable row count, summary table, per-variable inspec
 mean/median/SD/range plus a histogram; categorical → frequency table plus a bar chart), an IQR-based
 outlier filter, and a CSV download of the filtered data.
 
-![Data Explorer](images/gui_tab1.png)
+![Data Explorer](gui_tab1.png)
 
 ### Tab 2 — Descriptive & Visuals
 Full descriptive table (mean, median, mode, range, variance, SD, quartiles, IQR, skewness) and five
@@ -96,7 +98,7 @@ dynamic chart types — **histogram** (adjustable bins, optional split by catego
 (grouped by any categorical variable), **bar chart**, **scatter plot** (with fitted line and live
 r²), and **correlation heatmap** (Pearson or Spearman). Every chart is downloadable as PNG.
 
-![Descriptive & Visuals](images/gui_tab2.png)
+![Descriptive & Visuals](gui_tab2.png)
 
 ### Tab 3 — Probability Calculator
 Computes **basic** and **complementary** probabilities, **joint** probability (with an independence
@@ -104,7 +106,7 @@ check), **conditional** probability (with the formula shown step by step), the *
 distribution (adjustable n, p, k, with E(X), Var(X) and a PMF plot), and the **normal**
 distribution (one- and two-sided areas, z-scores, model vs observed comparison, shaded curve).
 
-![Probability Calculator](images/gui_tab3.png)
+![Probability Calculator](gui_tab3.png)
 
 ### Tab 4 — Hypothesis Testing Lab
 Seven procedures with live p-value interpretation: **one-sample t-test**, **independent t-test**
@@ -112,7 +114,21 @@ Seven procedures with live p-value interpretation: **one-sample t-test**, **inde
 **chi-square test of independence** (observed and expected frequencies, Cramér's V), **Pearson &
 Spearman correlation**, and **confidence intervals** at 90 / 95 / 99 %.
 
-![Hypothesis Testing Lab](images/gui_tab4.png)
+![Hypothesis Testing Lab](gui_tab4.png)
+
+---
+
+## Charts from the notebook
+
+| File | Figure |
+|:---|:---|
+| `01_histogram.png` | Score distributions for the three subjects |
+| `02_boxplot.png` | Box plots and outliers |
+| `03_barchart.png` | Averages by gender and parental education |
+| `04_scatter.png` | Maths vs reading, with fitted line |
+| `05_heatmap.png` | Correlation heatmap |
+| `06_normal.png` | Normal curve fit and Q-Q plot |
+| `07_prep.png` | Maths score by test preparation course |
 
 ---
 
@@ -160,8 +176,7 @@ main                                 clean, working, tagged releases
 └── feature/gui-app                  Streamlit GUI (v2.0)
 ```
 
-Feature branches are merged into `main` via Pull Requests with `--no-ff` so the branch history is
-preserved.
+Feature branches are merged into `main` via Pull Requests.
 
 ## Releases
 
