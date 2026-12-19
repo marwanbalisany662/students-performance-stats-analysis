@@ -133,7 +133,7 @@ with tab1:
     n_rows = st.slider("Rows to show", 5, 100, 15, key="preview_rows")
     st.dataframe(df.head(n_rows), use_container_width=True)
 
-    st.subheader("Dataset summary")
+    st.subheader("Data summary")
     a, b = st.columns(2)
     with a:
         st.markdown(f"""
