@@ -110,7 +110,7 @@ st.title("📊 Students Performance in Exams")
 st.caption("Interactive statistical analysis — Probability and Statistics group project (v2.0)")
 
 c1, c2, c3, c4 = st.columns(4)
-c1.metric("Students", len(df))
+c1.metric("Students total", len(df))
 c2.metric("Mean math", f"{df.math_score.mean():.2f}")
 c3.metric("Mean reading", f"{df.reading_score.mean():.2f}")
 c4.metric("Mean writing", f"{df.writing_score.mean():.2f}")
