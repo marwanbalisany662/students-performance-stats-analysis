@@ -20,7 +20,7 @@ from scipy import stats
 # Page configuration
 # ----------------------------------------------------------------------------
 st.set_page_config(
-    page_title="Students Performance — Statistical Analysis",
+    page_title="Students Performance in Exams",
     page_icon="📊",
     layout="wide",
 )
