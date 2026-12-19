@@ -76,7 +76,7 @@ except FileNotFoundError:
     st.stop()
 
 st.sidebar.markdown("---")
-st.sidebar.subheader("Filters")
+st.sidebar.subheader("Filter")
 
 g_sel = st.sidebar.multiselect("Gender", sorted(df_full.gender.unique()),
                                default=sorted(df_full.gender.unique()))
