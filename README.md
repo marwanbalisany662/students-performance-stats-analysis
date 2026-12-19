@@ -14,8 +14,8 @@ Python — plus an interactive Streamlit GUI.
 | Name | Role |
 |:---|:---|
 | Marwan Muhamad | Dataset exploration & descriptive statistics |
-| _teammate 2_ | Probability |
-| _teammate 3_ | Inferential statistics & GUI |
+| Bahat Hiwa  | Probability |
+| Bryar Ali | Inferential statistics & GUI |
 
 ---
 
