@@ -150,7 +150,7 @@ with tab1:
         st.markdown("**Summary statistics (numerical variables)**")
         st.dataframe(df[SUBJECTS].describe().round(2), use_container_width=True)
 
-    st.subheader("Variable selector")
+    st.subheader("Variable picker")
     var = st.selectbox("Inspect a variable", list(df.columns[:8]), key="var_sel")
     if var in SUBJECTS:
         x = df[var]
