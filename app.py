@@ -173,7 +173,7 @@ with tab1:
         ax.set_ylabel("Count")
         st.pyplot(fig)
 
-    st.subheader("Outlier filter (IQR method)")
+    st.subheader("Outlier filter (IQR)")
     out_sub = st.selectbox("Subject", SUBJECTS, key="out_sub")
     q1, q3 = df[out_sub].quantile(.25), df[out_sub].quantile(.75)
     iqr = q3 - q1
