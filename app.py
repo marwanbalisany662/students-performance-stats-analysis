@@ -199,7 +199,7 @@ with tab1:
 with tab2:
     st.header("Descriptive Statistics & Visualisations")
 
-    st.subheader("Full descriptive table")
+    st.subheader("Descriptive table")
     rows = []
     for s in SUBJECTS:
         x = df[s]
