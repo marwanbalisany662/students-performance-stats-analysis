@@ -65,12 +65,45 @@ A 100-student subsample gave [60.50, 67.40] — far wider.
 | Chi-square | gender × passing | χ² = 15.6020 | 0.00008 | Reject H₀ |
 | Chi-square | prep course × passing | χ² = 15.7490 | 7.2 × 10⁻⁵ | Reject H₀ |
 | Independent t (Welch) | prep course on maths | t = 5.7870 | 1.0 × 10⁻⁸ | Reject H₀ |
+| Independent t (Welch) | lunch type on maths | t = 11.4841 | 5.5 × 10⁻²⁸ | Reject H₀ |
+| Chi-square | lunch type × passing | χ² = 71.5042 | 2.8 × 10⁻¹⁷ | Reject H₀ |
 
 Cohen's d for the male–female maths gap is **0.341**, a small effect. Significant does not mean
 large: with n = 1000 almost anything reaches significance.
 
 Tukey HSD after the ANOVA: every significant pair involves the "high school" group against the
 degree-holding groups. The higher levels do not differ significantly from each other.
+
+## Lunch type and maths score
+
+Lunch type stands in for family income, and it produces the largest group gap in the dataset,
+so it is tested here on its own.
+
+> H₀: μ(standard) = μ(free/reduced)   H₁: they differ   α = 0.05
+
+| Group | n | Mean maths |
+|:---|---:|---:|
+| Standard | 645 | 70.03 |
+| Free/reduced | 355 | 58.92 |
+| **Difference** | | **11.11** |
+
+Levene's test gives p = 0.074, so the variances are not significantly different, but Welch's
+t-test is used anyway as the safer default.
+
+| Statistic | Value |
+|:---|---:|
+| t | 11.4841 |
+| p | 5.5 × 10⁻²⁸ |
+| Cohen's d | 0.782 |
+
+**Reject H₀.** Students on standard lunch score **11.11 marks higher** in mathematics.
+
+The effect size is what matters here. Cohen's d = 0.782 is medium-to-large, against 0.341 for
+the gender gap. The socio-economic difference is more than twice the size of the gender
+difference, and it is the strongest single effect in this dataset.
+
+The chi-square test agrees: χ² = 71.5042, df = 1, p = 2.8 × 10⁻¹⁷. Of the 645 standard-lunch
+students 497 passed maths (77.1 %), against 180 of the 355 on free/reduced lunch (50.7 %).
 
 ## Correlation
 
@@ -85,5 +118,5 @@ artefact of outliers.
 
 ## Caveat
 
-The data are observational. Students chose whether to take the preparation course, so every
-finding here is an **association, not a causal effect**.
+The data are observational. Students chose whether to take the preparation course, and nobody
+chose their family's income. Every finding here is an **association, not a causal effect**.
