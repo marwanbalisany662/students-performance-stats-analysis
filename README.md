@@ -69,7 +69,7 @@ cd students-performance-stats-analysis
 pip install -r requirements.txt
 
 # 3. run the statistical analysis
-jupyter notebook analysis.ipynb
+python -m jupyter notebook analysis.ipynb
 
 # 4. launch the interactive GUI
 python -m streamlit run app.py
