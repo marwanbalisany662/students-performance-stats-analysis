@@ -141,7 +141,7 @@ Spearman correlation**, and **confidence intervals** at 90 / 95 / 99 %.
 | Males score higher in maths; females in reading & writing | Welch *t* = 5.40, *p* < 0.001 (*d* = 0.34, small) |
 | Test preparation is associated with higher scores in all subjects | *t* = 5.79, *p* < 0.001 (maths, +5.6 marks) |
 | Parental education is associated with performance | ANOVA *F* = 6.52, *p* < 0.001 |
-| Lunch type shows the largest gap (~11 marks in maths) | Means 70.03 vs 58.92 |
+| Lunch type shows the largest gap (~11 marks in maths) | Welch *t* = 11.48, *p* < 0.001 (*d* = 0.78, medium-large) |
 | All three subjects strongly correlated | *r* = 0.80 to 0.96, all *p* < 0.001 |
 | Scores are approximately normal | P(>80): model 17.95 % vs data 17.60 % |
 
@@ -164,6 +164,47 @@ Spearman correlation**, and **confidence intervals** at 90 / 95 / 99 %.
 5. **Research questions** — eight questions answered with the computed results
 6. **Final analysis and discussion** — findings, subject comparison, associated factors,
    limitations, conclusions
+
+---
+
+## Statistical methods and why they were chosen
+
+### Probability
+
+A student "passes" a subject at 60 or above. The dataset defines no pass mark, so this is our own
+threshold, and every probability below depends on it.
+
+- **Simple and complementary** — P(pass) counted directly as a relative frequency, P(fail) as
+  1 − P(pass).
+- **Joint** — P(female ∩ passed), compared against P(female) × P(passed) to check independence.
+  The two differ, which is the first sign the events are related.
+- **Conditional** — P(A|B) = P(A ∩ B) / P(B). Used to ask how knowing one thing about a student
+  changes the chance they passed.
+- **Binomial** — applies because drawing 10 students gives a fixed number of independent trials,
+  two outcomes each, and the same probability every time.
+- **Normal** — the three score distributions are bell-shaped, so a normal model was fitted and
+  checked against the real proportions. It agrees to within half a percentage point.
+
+### Choosing a hypothesis test
+
+| Situation | Test used | Why |
+|:---|:---|:---|
+| One mean against a fixed value | One-sample t | Compares a sample mean to a constant |
+| Two independent groups | Welch's t | Does not assume the two variances are equal |
+| Two scores from the same student | Paired t | The samples are not independent |
+| More than two groups | One-way ANOVA | Avoids inflating false positives from repeated t-tests |
+| Two categorical variables | Chi-square | Both variables are categories, not numbers |
+| Two numeric variables | Pearson and Spearman | Pearson for linear, Spearman as an outlier-robust check |
+
+Levene's test was run before each two-group comparison to check the equal-variance assumption.
+Welch's t-test was used regardless, as the safer default.
+
+### Effect size
+
+Every significant result is reported with Cohen's *d* where it applies. With n = 1000 almost any
+difference reaches significance, so the p-value alone is not enough. The gender gap in maths is
+significant at *p* < 0.001 but *d* = 0.341, a small effect. The lunch-type gap is *d* = 0.782,
+more than twice as large.
 
 ---
 
