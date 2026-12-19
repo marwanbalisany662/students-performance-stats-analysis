@@ -197,7 +197,7 @@ with tab1:
 # TAB 2 — DESCRIPTIVE & VISUALS
 # ============================================================================
 with tab2:
-    st.header("Descriptive Statistics & Visualisations")
+    st.header("Descriptive statistics and charts")
 
     st.subheader("Descriptive table")
     rows = []
