@@ -62,7 +62,7 @@ def fig_download(fig, name):
 # ----------------------------------------------------------------------------
 # Sidebar
 # ----------------------------------------------------------------------------
-st.sidebar.title("⚙️ options")
+st.sidebar.title("⚙️ setting")
 
 pass_mark = st.sidebar.slider("Pass mark (score ≥)", 40, 80, 60, 5,
                               help="A student 'passes' a subject at or above this score.")
