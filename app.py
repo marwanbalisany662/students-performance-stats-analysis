@@ -182,7 +182,7 @@ with tab1:
     o1, o2, o3 = st.columns(3)
     o1.metric("Lower fence", f"{lo:.1f}")
     o2.metric("Upper fence", f"{hi:.1f}")
-    o3.metric("Outliers found", int(mask.sum()))
+    o3.metric("Outliers", int(mask.sum()))
     if mask.sum():
         st.dataframe(df.loc[mask].sort_values(out_sub), use_container_width=True)
     else:
